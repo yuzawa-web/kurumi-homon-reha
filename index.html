@@ -19,7 +19,7 @@
 
 <!--
   訪問リハビリステーション くるみ　ページ（2026年12月17日 作成・上尾くるみ版の型をもとに、訪問の事業所向けに組み替え）
-  ・構成：1枚目（動画）→ ①ポイント → ②ご利用までの流れ → ③料金 → ④パンフレット → ⑤よくあるご質問 → ⑥まずはご相談ください → フッター
+  ・構成：1枚目（写真）→ ①ポイント → ②ご利用までの流れ → ③料金 → ④パンフレット → ⑤よくあるご質問 → ⑥まずはご相談ください → フッター
   ・訪問の事業所のため「1日の流れ」は「ご利用までの流れ」に、Instagramの節は「よくあるご質問」に置きかえています。
   ・あとで差し替える場所は、黄色い点線の枠（class="blank"）で探せます。
   ・id="btn-…" は押された回数を数える印です。消さないでください。
@@ -149,9 +149,8 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 <section aria-labelledby="fv-lead" style="position: relative; background: #F7F5EE">
     <div class="hero-frame" style="height: var(--hero-h); position: relative; background: #2A3F57; display: flex; align-items: center; justify-content: center; overflow: hidden">
     <div aria-hidden="true" style="position: absolute; inset: 0; background: repeating-linear-gradient(135deg, rgba(255,255,255,.035) 0 18px, rgba(255,255,255,0) 18px 36px)"></div>
-    <!-- 背景の動画（音なし・くり返し）。kurumi-homon-reha-hero.mp4＝パソコン用／kurumi-homon-reha-hero-sp.mp4＝スマホ用（軽い版）／kurumi-homon-reha-hero-poster.jpg＝止め絵。パンフレットの写真をゆっくり動かして作った動画です -->
-    <video class="hero-video" autoplay muted loop playsinline preload="none" poster="kurumi-homon-reha-hero-poster.jpg" aria-hidden="true"
-           data-src-pc="kurumi-homon-reha-hero.mp4" data-src-sp="kurumi-homon-reha-hero-sp.mp4"></video>
+    <!-- 1枚目の写真（静止画）：kurumi-homon-reha-hero.jpg。パンフレットの写真です -->
+    <img class="hero-video" src="kurumi-homon-reha-hero.jpg" alt="" width="1920" height="1080" style="object-position: 50% 30%">
   </div>
   <div class="hero-over" style="position: absolute; z-index: 2; height: var(--hero-h); background: linear-gradient(to top, rgba(22,40,62,.58) 0%, rgba(22,40,62,.14) 45%, rgba(22,40,62,0) 70%); display: flex; align-items: flex-end">
     <div class="wrap" style="padding-bottom: 40px; text-align: center">
@@ -416,7 +415,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 /* 背景の動画：端末で「動きを減らす」設定の方には、動画を止めて止め絵だけを見せます */
 (function(){
   var v=document.querySelector('.hero-video');
-  if(!v) return;
+  if(!v||v.tagName!=='VIDEO') return;
   if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches){
     v.removeAttribute('autoplay'); return;   /* 止め絵（poster）だけを見せる */
   }
