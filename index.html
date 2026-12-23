@@ -322,10 +322,25 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
     <h2 class="h2" id="fee-title">ご利用料金について</h2>
     <svg class="uline" viewBox="0 0 120 10" aria-hidden="true"><path d="M3 6 C 30 2, 60 9, 117 4" stroke="#E4C939" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
     <p class="lede">介護保険が使えます。ご負担は、介護保険負担割合証に書かれた割合（1〜3割）に応じた金額です。</p>
-    <div style="border: 1px solid #E2D9C6; border-radius: 16px; padding: 26px; margin-bottom: 24px">
+    <div class="fbox" style="border: 1px solid #E2D9C6; border-radius: 16px; padding: 26px; margin-bottom: 24px">
       <h3 style="margin: 0 0 4px; font-family: 'Zen Maru Gothic', sans-serif; font-size: 19px; color: #1E4068">介護保険の自己負担の目安</h3>
-      <p style="margin: 0 0 14px; font-size: 13px; color: #5A6874">訪問の回数・時間によって変わります</p>
-      <p style="margin: 0"><span class="blank">料金表（料金表）をいただければ、ここに金額の表を入れます</span></p>
+      <p style="margin: 0 0 14px; font-size: 13px; color: #5A6874">1回（20分）あたりの金額です。ご負担の割合は、介護保険負担割合証でご確認ください</p>
+      <style>
+.ftbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 6px}
+.ftbl{width:100%;border-collapse:collapse;font-size:14px;line-height:1.5;color:#23303B;min-width:300px}
+.ftbl caption{caption-side:top;text-align:left;font-weight:700;font-size:15px;color:#1E4068;padding:14px 0 8px}
+.ftbl th,.ftbl td{border-bottom:1px solid #E8E1D1;padding:9px 10px;text-align:right;white-space:nowrap}
+.ftbl thead th{background:#EEF2F7;color:#1E4068;font-size:13px;font-weight:700;text-align:right}
+.ftbl thead th:first-child,.ftbl tbody th{text-align:left;white-space:normal;font-weight:500}
+.ftbl tbody th small{display:block;font-size:12px;color:#5A6874}
+.ftbl tr.sub th{background:#F7F5EE;font-weight:700;color:#1E4068;font-size:13px}
+.fnote{margin:10px 0 0;padding:0;list-style:none;font-size:13px;line-height:1.85;color:#5A6874}
+.fnote li{padding-left:1em;text-indent:-1em}
+.fnote li::before{content:"※ "}
+.fmore{margin:14px 0 0;border:1px solid #E2D9C6;border-radius:12px;padding:0 14px}
+.fmore summary{cursor:pointer;padding:12px 0;font-weight:700;font-size:14px;color:#1E4068}
+@media (max-width:600px){#fee .fbox{padding:20px 12px !important}.ftbl{font-size:12.5px}.ftbl th,.ftbl td{padding:8px 4px}.ftbl thead th{font-size:12px}.fmore{padding:0 8px}}
+</style><div class="ftbl-wrap"><table class="ftbl"><thead><tr><th scope="col">項目</th><th scope="col">1割負担</th><th scope="col">2割負担</th><th scope="col">3割負担</th></tr></thead><tbody><tr class="sub"><th colspan="4" scope="rowgroup">要介護1〜5の方（訪問リハビリテーション）</th></tr><tr><th scope="row">訪問リハビリテーション費<small>308単位／回・1回（20分）あたり</small></th><td>334円</td><td>667円</td><td>1,001円</td></tr><tr class="sub"><th colspan="4" scope="rowgroup">加算（あてはまる場合）</th></tr><tr><th scope="row">リハビリテーションマネジメント加算（ロ）<small>213単位／月</small></th><td>231円</td><td>462円</td><td>692円</td></tr><tr><th scope="row">移行支援加算<small>17単位／日</small></th><td>19円</td><td>40円</td><td>55円</td></tr><tr><th scope="row">サービス提供体制強化加算<small>6単位／回</small></th><td>7円</td><td>13円</td><td>19円</td></tr><tr><th scope="row">退院時共同指導加算<small>600単位／回</small></th><td>650円</td><td>1,230円</td><td>1,949円</td></tr><tr><th scope="row">短期集中リハビリテーション実施加算<small>200単位／日</small></th><td>217円</td><td>434円</td><td>650円</td></tr><tr><th scope="row">認知症短期集中リハビリテーション実施加算<small>240単位／日</small></th><td>260円</td><td>520円</td><td>780円</td></tr><tr><th scope="row">口腔連携強化加算<small>50単位／月</small></th><td>54円</td><td>108円</td><td>162円</td></tr><tr><th scope="row">介護職員等処遇改善加算<small>総単位数の1.5％</small></th><td>—</td><td>—</td><td>—</td></tr><tr class="sub"><th colspan="4" scope="rowgroup">要支援1・2の方（介護予防訪問リハビリテーション）</th></tr><tr><th scope="row">介護予防訪問リハビリテーション費<small>298単位／回・1回（20分）あたり</small></th><td>323円</td><td>645円</td><td>968円</td></tr><tr class="sub"><th colspan="4" scope="rowgroup">加算（あてはまる場合）</th></tr><tr><th scope="row">短期集中リハビリテーション実施加算<small>200単位／日</small></th><td>217円</td><td>434円</td><td>650円</td></tr><tr><th scope="row">退院時共同指導加算<small>600単位／回</small></th><td>650円</td><td>1,230円</td><td>1,949円</td></tr><tr><th scope="row">サービス提供体制強化加算<small>6単位／回</small></th><td>7円</td><td>13円</td><td>19円</td></tr><tr><th scope="row">口腔連携強化加算<small>50単位／月</small></th><td>54円</td><td>108円</td><td>162円</td></tr><tr><th scope="row">介護職員等処遇改善加算<small>総単位数の1.5％</small></th><td>—</td><td>—</td><td>—</td></tr></tbody></table></div><ul class="fnote"><li>令和8年6月からの料金です（1単位10.83円）。</li><li>訪問リハビリは20分を1回として数えます。たとえば40分のご利用は2回分、60分のご利用は3回分になります。</li><li>加算は、あてはまる場合にかかります。実際のご請求は、1か月分のご利用の合計から計算します。</li></ul>
     </div>
     <div class="fee">
       <div style="border: 1px solid #E2D9C6; border-radius: 16px; padding: 26px">
